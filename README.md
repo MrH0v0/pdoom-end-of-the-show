@@ -8,7 +8,7 @@ A heart hosts a doomsday variety show. Every prediction buys another encore. Eve
 
 **59 shots · 4,700 frames · 1920 × 1080 · 30 fps · 2:36.67**
 
-[分镜 / Storyboard](SPEC.md) · [运行 / Run](#run) · [MIT](LICENSE) · [Credits](CREDITS.md)
+[原曲 / Soundtrack](https://github.com/MrH0v0/pdoom-end-of-the-show/releases/tag/v1.0.0) · [分镜 / Storyboard](SPEC.md) · [运行 / Run](#run) · [MIT](LICENSE) · [Credits](CREDITS.md)
 
 ## 请留意那条红线
 
@@ -24,7 +24,7 @@ A heart hosts a doomsday variety show. Every prediction buys another encore. Eve
 
 **直接看**　下载并解压仓库，打开 `index.html`。点击画面或按空格播放，拖动时间条定位，左右键跳转五秒。默认无声。选择 **载入音频** 可同步播放有权使用的本机音频，文件只在本机读取。
 
-**Quick preview**　Open `index.html` in a modern browser, then click the canvas. No build or server is needed. Use **Audio** to select your own local track. The animation runs without it. The recording and song lyrics are excluded from this repository.
+**Quick preview**　Open `index.html` in a modern browser, then click the canvas. No build or server is needed. Use **Audio** to select your own local track. The animation runs without it. The [release](https://github.com/MrH0v0/pdoom-end-of-the-show/releases/tag/v1.0.0) provides the media separately from the source code.
 
 ### Render
 
@@ -47,7 +47,7 @@ npm run silent
 
 ### With sound
 
-Add a local copy you have permission to use at `assets/pdoom.mp3`. The reference cut starts at 0 and runs 156.65 seconds. You also need Python 3.11+, FFmpeg and ffprobe on PATH. The commands below overwrite the named outputs.
+Download [`pdoom.mp3`](https://github.com/MrH0v0/pdoom-end-of-the-show/releases/download/v1.0.0/pdoom.mp3) into `assets/` or supply your own authorized recording at `assets/pdoom.mp3`. The reference cut starts at 0 and runs 156.65 seconds. You also need Python 3.11+, FFmpeg and ffprobe on PATH. The commands below overwrite the named outputs.
 
 ```sh
 python -m pip install -r requirements.txt

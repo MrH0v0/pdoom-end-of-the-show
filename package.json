@@ -1,0 +1,27 @@
+{
+  "name": "pdoom-end-of-the-show",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test.cjs",
+    "sample": "node render.cjs film 0 90 640 2",
+    "silent": "node render.cjs silent 0 4700 1920 4",
+    "render": "node render.cjs film 0 4700 1920 4",
+    "poster": "node poster.cjs",
+    "verify": "python verify.py",
+    "portable": "python portable.py",
+    "finish": "python finish.py"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  },
+  "description": "The End of the Show | A procedural Canvas music video for I’m Upping My P(doom)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrH0v0/pdoom-end-of-the-show.git"
+  }
+}

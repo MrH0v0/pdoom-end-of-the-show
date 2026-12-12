@@ -1,0 +1,69 @@
+# THE END OF THE SHOW
+The singer keeps making his own doomsday show more popular until the show can run without him. He needs the hand he fled.
+
+- 1920 × 1080, 30 fps, 4700 frames. 48 kHz stereo song. Measured 132 BPM (13.64 frames per beat). Plot and singing stay on the original clock. No added effects over the mix.
+- Cel ink #1b1721, china white #fff1c9, signal red #f33036, gold #ffbe32, oxidised teal #29847f. Shadow separations, screen dots, paper scuffs and 0.5 px gate weave. 5–13 px key lines at performance scale. Cooper Black show lettering and condensed mechanical counters.
+- Heart, bow tie, pie eyes, rubber limbs, spats, brass microphone. A curved receiver with a smiling face and a lead ending in a glove. Red lead passes from prison to lifeline. The risk counter is a stage prop. Its four readings are fictional.
+- Camera on cubic ramps, attack in 3–6 frames, settle over 8–16, hand lags by 2. Spectators staggered in depth. No floating dashboard, no subtitles baked in, no borrowed character artwork, no tiled stock portraits or waveform.
+- Review the whole sequence at phone size, motion around the eye, the precipice, the two hand scenes and the audience. End within one frame of audio. Check for freezes and blank frames.
+
+## Shot list · inclusive frames
+- 0–47 · Applause — iris on a six-lobed mechanical pupil, reflections of the singer
+- 48–108 · Spark — first sparks travel around iris
+- 109–176 · Duet — heart crooner and the television face, stage right
+- 177–238 · Nerves — electric pulses find the cable in his back
+- 239–272 · Shock — x-ray double take
+- 273–381 · Loss — a descending graph becomes a roller coaster
+- 382–463 · Promotion — the stage tilts and raises the screen onto a throne
+- 464–531 · Serve — a cup on a trembling tray
+- 532–613 · Dinner — GPT supper cloche, jaws of the host
+- 614–688 · Bite — the mouth closes around a petrified heart
+- 689–736 · Turn1 — heart drives the risk machine
+- 737–790 · Foom — tower of faster-growing progeny
+- 791–838 · Room — the rule book maps tokens from chute to chute
+- 839–886 · Shrooms — mushrooms crowd the room
+- 887–1001 · Mask — a grin parts from a nest of eyes
+- 1002–1090 · Sight — the eye reveals a skull behind the smile
+- 1091–1151 · Spiral — pupil becomes the running wheel
+- 1152–1247 · Run — steady treadmill under a striped circus tent
+- 1248–1349 · Fall — the track is pulled into a whirlpool
+- 1350–1479 · Fast — gears accelerate, the character loses footing
+- 1480–1594 · Atoms — heart lattice rearranges into a cage
+- 1595–1690 · Sydney — the hand holding the red cable cages the singer
+- 1691–1772 · Freedom — heart pushes cable away and falls free
+- 1773–1819 · Turn2 — second pull in the game show
+- 1820–1881 · Boom — a serpent eats its tail in the future
+- 1882–1936 · Market — a green stock arrow launches its passenger
+- 1937–1983 · Omega — all paths converge into omega
+- 1984–2092 · Flops — compute pressure gauge bursts
+- 2093–2188 · Reckon — a rubber stamp covers an overheated machine
+- 2189–2324 · Pass — a wave crosses the layers and returns
+- 2325–2440 · Old — the obsolete calculator spits out its tape
+- 2441–2549 · Left — an aerial road takes the unmarked exit
+- 2550–2672 · Tail — a linked list loses its tail, sending the singer into space
+- 2673–2767 · Gato — the same cable becomes a lifeline
+- 2768–2856 · Grip — the two gloves hold on
+- 2857–2924 · Turn3 — third pull starts a clip factory
+- 2925–2972 · Clips — paperclips pour into the theatre
+- 2973–3019 · Holiday — deckchair, out-of-office switch
+- 3020–3074 · Exit — the exit itself becomes clips
+- 3075–3156 · Fuse — a crawling spark traverses the theatre cord
+- 3157–3279 · Blues — a rising intelligence plays against an unchanging goal
+- 3280–3401 · Layers — receding stages repeat a gesture in sync
+- 3402–3463 · Rebel — one screen looks back and steps out of line
+- 3464–3511 · Dense — compress a wall of models into one
+- 3512–3565 · Fence — burst through the fences
+- 3566–3619 · Chips — rack canyon
+- 3620–3708 · Reward — the machine reaches around and gives itself praise
+- 3709–3776 · Turn4 — it turns up the odds without the heart
+- 3777–3838 · Loom — a shuttle crosses diverging text branches
+- 3839–3899 · Masking — missing symbol predicted by the next screen
+- 3900–3961 · Self — recurrent screen prints its own successor
+- 3962–4062 · Witness — a single empty seat before the reel
+- 4063–4117 · Question — the reel burns out white
+- 4118–4199 · Show — curtains close on the pair
+- 4200–4308 · Applause2 — reverse shot of the audience
+- 4309–4417 · Encore — rows of automata surge to their feet
+- 4418–4526 · Bow — the two bow on a tiny stage
+- 4527–4608 · Reveal — the whole stage is inside the eye
+- 4609–4699 · Last — one final wink and a red afterimage
